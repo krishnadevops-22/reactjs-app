@@ -6,6 +6,7 @@ pipeline {
              sh '''cd $WORKSPACE
                    docker build -t reactjs/react22v${BUILD_NUMBER} .'''          
            }
+		 }
            stage('push ECR'){
             steps {
                 sh '''
