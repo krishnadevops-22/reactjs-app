@@ -1,5 +1,5 @@
 # build environment
-FROM node:18 As build
+FROM node:13 As build
 WORKDIR /app
 ENV PATH /app/node_modules/.bin:$PATH
 COPY package*.json ./
